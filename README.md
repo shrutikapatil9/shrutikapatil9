@@ -5,29 +5,12 @@ I am a Data Science enthusiast focused on building real-world machine learning p
 
 ---
 
-## 🧠 Skills
+## Skills
 - Python (Pandas, NumPy, Scikit-learn)
 - Machine Learning
 - Data Visualization (Matplotlib, Seaborn)
 - SQL (Basic to Intermediate)
 - Git & GitHub
-
----
-
-## 📊 Featured Projects
-
-### 🚀 Customer Churn Prediction (End-to-End ML Project)
-Predicting telecom customer churn using classification models.
-
-Tech Stack: Python, Pandas, Scikit-learn, XGBoost
-
-👉 Highlights:
-- EDA + Feature Engineering
-- Class Imbalance handling (SMOTE)
-- Model comparison (Logistic Regression, Random Forest, XGBoost)
-- Feature importance & business insights
-
-🔗 GitHub: https://github.com/shrutikapatil9/customer-churn-prediction-telco
 
 ---
 
